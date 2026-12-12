@@ -75,7 +75,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   Lower:
-  - '!'
+  - {t: colemak, h: toggle}
   - '@'
   - '#'
   - '['
