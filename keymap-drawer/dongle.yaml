@@ -31,7 +31,7 @@ layers:
   - ','
   - .
   - /
-  - BSPC
+  - {t: BSPC, h: Function}
   - {t: ESC, h: Function}
   - Lower
   - ENTER
@@ -179,8 +179,8 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - PG DN
-  - {t: ▽, type: trans}
   - {type: held}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
