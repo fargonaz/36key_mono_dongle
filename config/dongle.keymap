@@ -20,7 +20,7 @@
 #define LOWER    2
 #define UPPER    3
 #define FUNCTION 4 
-#define META     5
+#define META     6
 
 / {
     keymap {

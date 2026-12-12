@@ -1,4 +1,4 @@
-layout: {zmk_keyboard: dongle, dts_layout: dongle.dtsi}
+layout: {zmk_keyboard: dongle}
 layers:
   Base:
   - Q
